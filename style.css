@@ -35,6 +35,7 @@ header .w { display: flex; flex-wrap: wrap; gap: 6px 24px; align-items: center; 
 header b { font-size: 18px; margin-right: auto; }
 header a { color: var(--text); text-decoration: none; padding: 6px 0; }
 header a:hover, header a[aria-current] { color: var(--accent); }
+.logo { display: inline-flex; align-items: center; gap: 10px; }
 @media (max-width: 480px) { header b { width: 100%; } }
 
 /* Content */
